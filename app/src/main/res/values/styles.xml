@@ -1,0 +1,34 @@
+<resources>
+    <style name="SkillTagRed">
+        <item name="android:padding">8dp</item>
+        <item name="android:background">#FF5252</item> <!-- bright red -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+
+    <style name="SkillTagOrange">
+        <item name="android:padding">8dp</item>
+        <item name="android:background">#FFA145</item> <!-- bright orange -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+
+    <style name="SkillTagGreen">
+        <item name="android:padding">8dp</item>
+        <item name="android:background">#4CAF50</item> <!-- bright green -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+
+    <style name="SkillTagBlue">
+        <item name="android:padding">8dp</item>
+        <item name="android:background">#3CB4FF</item> <!-- bright blue -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+
+</resources>
